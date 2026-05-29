@@ -278,7 +278,7 @@ fsql.Update<T1>()
 ```sql
 UPDATE `T1` a
 INNER JOIN `T2` b ON (a.`id` = b.`groupid`)
-SET a.`bname` = b.`name`, a.`bcode` = concat(b.`id`, a.`code`), a.`flag` = 1
+SET a.`bname` = b.`name`, a.`bcode` = concat(b.`id`, a.`code`), `flag` = 1
 WHERE a.`id` > 0 AND b.`id` > 0
 ```
 

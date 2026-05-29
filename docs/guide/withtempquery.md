@@ -221,7 +221,7 @@ fsql.Select<UnitLog>()
     .Where((a,b,c) => b.RN < 2)
     .ToSql((a,b,c) => new MB51_View
     {
-        //CkassIfCation = a.CkassIfCation,
+        CkassIfCation = a.CkassIfCation,
         PGI = b.DeliveryInstractionStatus,
         PGITime = b.UpTime,
         IsDelayPGI = true,
