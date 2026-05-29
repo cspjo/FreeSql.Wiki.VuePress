@@ -50,7 +50,7 @@ export default defineUserConfig({
             'link',
             { rel: 'apple-touch-icon', href: `/apple-touch-icon.png` },
         ],
-        ['link', { rel: 'stylesheet', href: '//at.alicdn.com/t/font_2410206_mfj6e1vbwo.css' }],
+        ['link', { rel: 'stylesheet', href: 'https://at.alicdn.com/t/font_2410206_mfj6e1vbwo.css' }],
         [
             'script', {
                 type: 'text/javascript',
